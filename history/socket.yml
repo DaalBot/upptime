@@ -1,7 +1,7 @@
 url: https://socket.daalbot.xyz/
-status: up
-code: 200
-responseTime: 322
-lastUpdated: 2026-12-29T04:36:03.555Z
+status: down
+code: 502
+responseTime: 242
+lastUpdated: 2026-12-29T19:49:56.806Z
 startTime: 2025-10-27T20:37:12.625Z
 generator: Upptime <https://github.com/upptime/upptime>
