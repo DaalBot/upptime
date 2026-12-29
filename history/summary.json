@@ -4,17 +4,17 @@
     "url": "https://api.daalbot.xyz/ping",
     "icon": "https://icons.duckduckgo.com/ip3/api.daalbot.xyz.ico",
     "slug": "api",
-    "status": "up",
+    "status": "down",
     "uptime": "98.46%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.46%",
-    "time": 481,
-    "timeDay": 335,
-    "timeWeek": 273,
-    "timeMonth": 252,
-    "timeYear": 470,
+    "time": 480,
+    "timeDay": 236,
+    "timeWeek": 256,
+    "timeMonth": 248,
+    "timeYear": 469,
     "dailyMinutesDown": {
       "2026-05-04": 50,
       "2026-05-07": 145,
@@ -31,7 +31,8 @@
       "2026-11-04": 154,
       "2026-11-22": 408,
       "2026-11-25": 266,
-      "2026-11-24": 151
+      "2026-11-24": 151,
+      "2026-12-29": 1
     }
   },
   {
@@ -39,16 +40,16 @@
     "url": "https://bot.daalbot.xyz/get/test/ping",
     "icon": "https://icons.duckduckgo.com/ip3/bot.daalbot.xyz.ico",
     "slug": "o-auth",
-    "status": "up",
-    "uptime": "78.41%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "78.45%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "78.41%",
+    "uptimeYear": "78.45%",
     "time": 400,
-    "timeDay": 302,
-    "timeWeek": 258,
-    "timeMonth": 249,
+    "timeDay": 291,
+    "timeWeek": 261,
+    "timeMonth": 250,
     "timeYear": 400,
     "dailyMinutesDown": {
       "2026-03-26": 118,
@@ -130,7 +131,8 @@
       "2026-10-14": 180,
       "2026-11-22": 408,
       "2026-11-25": 266,
-      "2026-11-24": 151
+      "2026-11-24": 151,
+      "2026-12-29": 1
     }
   },
   {
@@ -138,16 +140,16 @@
     "url": "https://discord.daalbot.xyz/api/ping",
     "icon": "https://icons.duckduckgo.com/ip3/discord.daalbot.xyz.ico",
     "slug": "bot",
-    "status": "up",
-    "uptime": "87.53%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "87.54%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "82.00%",
+    "uptimeYear": "82.15%",
     "time": 342,
-    "timeDay": 287,
+    "timeDay": 273,
     "timeWeek": 257,
-    "timeMonth": 237,
+    "timeMonth": 238,
     "timeYear": 272,
     "dailyMinutesDown": {
       "2026-03-03": 929,
@@ -223,7 +225,8 @@
       "2026-10-14": 180,
       "2026-11-05": 93,
       "2026-11-04": 153,
-      "2026-11-22": 408
+      "2026-11-22": 408,
+      "2026-12-29": 0
     }
   },
   {
@@ -231,16 +234,16 @@
     "url": "https://socket.daalbot.xyz/",
     "icon": "https://icons.duckduckgo.com/ip3/socket.daalbot.xyz.ico",
     "slug": "socket",
-    "status": "up",
+    "status": "down",
     "uptime": "99.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.86%",
     "time": 255,
-    "timeDay": 322,
-    "timeWeek": 265,
-    "timeMonth": 269,
+    "timeDay": 282,
+    "timeWeek": 262,
+    "timeMonth": 268,
     "timeYear": 258,
     "dailyMinutesDown": {
       "2026-04-09": 164,
@@ -256,7 +259,8 @@
       "2026-10-15": 82,
       "2026-10-14": 180,
       "2026-11-05": 93,
-      "2026-11-04": 153
+      "2026-11-04": 153,
+      "2026-12-29": 0
     }
   }
 ]
