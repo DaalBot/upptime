@@ -1,7 +1,7 @@
 url: https://discord.daalbot.xyz/api/ping
-status: up
-code: 200
-responseTime: 98
-lastUpdated: 2026-12-31T03:33:23.816Z
+status: down
+code: 502
+responseTime: 113
+lastUpdated: 2026-12-31T22:15:17.599Z
 startTime: 2024-09-01T21:44:44.401Z
 generator: Upptime <https://github.com/upptime/upptime>
